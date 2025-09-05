@@ -1,0 +1,19 @@
+7. Créer un système de gestion des stocks
+
+Ce projet consiste à créer un système de gestion des stocks dans
+un magasin ou un entrepôt. Vous devrez travailler avec bases de données
+et concevoir des modèles de données pour assurer le suivi des produits,
+des quantités et des prix. Vous apprendrez également les opérations CRUD
+(création, lecture, mise à jour, suppression) lorsque vous interagissez avec
+la base de données à l'aide du langage SQL.
+
+Voici quelques-unes des fonctions que vous pouvez inclure dans
+votre système de gestion des stocks :
+
+    Ajouter de nouveaux produits à l'inventaire
+    Mise à jour des quantités et des prix des produits
+    Produire des rapports sur les ventes et les niveaux de stock
+
+Ce projet peut être utile à toute personne souhaitant devenir
+ administrateur de base de données ou scientifique des données,
+ car la connaissance du langage SQL est essentielle dans ces fonctions.
